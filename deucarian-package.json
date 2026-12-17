@@ -1,6 +1,6 @@
 {
   "packageId": "com.deucarian.combat",
-  "displayName": "Deucarian Combat",
+  "displayName": "KernKit Combat",
   "samplePolicy": "compiled-example",
   "ownedCapabilities": [],
   "runtimeAssemblies": [
